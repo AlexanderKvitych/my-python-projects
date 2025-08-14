@@ -1,0 +1,16 @@
+# --- macOS ---
+.DS_Store
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+
+# Віртуальне середовище
+venv/
+.env/
+
+# --- Логи ---
+*.log
+
+# Тестові файли
+fragment_test.py
